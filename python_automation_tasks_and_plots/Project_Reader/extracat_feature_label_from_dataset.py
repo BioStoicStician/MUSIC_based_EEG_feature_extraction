@@ -74,8 +74,8 @@ def get_location_label_list(dir_location_local, label_dict_local):
 
 
 def run_test():
-    #data_set_dir_location = "/home/abrar/Desktop/transformed_seed_extracted/music_dir_extracted_channels/"
-    data_set_dir_location = "/home/abrar/Desktop/trasformed_seed_augmented/music_dir_augmented_1_14/"
+    #data_set_dir_location = ""
+    data_set_dir_location = ""
     class_label_dict = {"Neg": 0, "Neu": 1, "Pos": 2}
 
     feature_matrix, label_matrix, label_vector = get_feature_label_matrix(data_set_dir_location, class_label_dict)
@@ -102,7 +102,7 @@ def run_test():
 
 
 def run_test_v2():
-    data_set_dir_location = "/home/abrar/Desktop/trasformed_seed_augmented/music_dir_real_15/"
+    data_set_dir_location = ""
     class_label_dict = {"Neg": 0, "Neu": 1, "Pos": 2}
 
     feature_matrix, label_matrix, label_vector = get_feature_label_matrix(data_set_dir_location, class_label_dict)
@@ -124,7 +124,7 @@ def run_test_v2():
 
 
 def run_music_7():
-    data_set_dir_location = "/home/abrar/Desktop/music_7_dir/"
+    data_set_dir_location = ""
     class_label_dict = {"Neg": 0, "Neu": 1, "Pos": 2}
 
     feature_matrix, label_matrix, label_vector = get_feature_label_matrix(data_set_dir_location, class_label_dict)

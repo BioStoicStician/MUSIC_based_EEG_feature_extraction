@@ -4,7 +4,7 @@ import numpy as np
 from numpy import load
 
 """
-dir_location = "/home/abrar/Desktop/transformed_seed_extracted/welch_dir_extracted_channels/Pos/"
+dir_location = ""
 
 label_value = 2
 
@@ -13,7 +13,7 @@ welc_array, welc_label = read_dir_matrix(dir_location, label_value)
 print(welc_label[0:20])
 print(welc_array.shape)
 """
-loc_local = "/home/abrar/PycharmProjects/tfLearner_v4/model_80_genuine_100_pca/"
+loc_local = ""
 label_train_local = load(loc_local + "music_nn_label_train.npy")
 
 print(label_train_local)
@@ -47,7 +47,7 @@ print(label_train_local)
 
 
 """sub_1_test = one_file("1-1-3neg_music.csv",
-                      "/home/abrar/Desktop/transformed_seed_extracted/music/Subject 1/Neg/")
+                      "")
 
 
 print(sub_1_test.file_loc)
@@ -55,7 +55,7 @@ print(sub_1_test.dir_loc)
 print(sub_1_test.file_name)
 """
 
-"""file_loc = "/home/abrar/Desktop/transformed_seed_extracted/music/Subject 1/Neg/1-1-3neg_music.csv"
+"""file_loc = ""
 
 data_frame_local = pd.read_csv(file_loc)
 

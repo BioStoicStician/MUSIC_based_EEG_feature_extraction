@@ -6,10 +6,10 @@ from file_class_script import File_Class
 from file_class_extended_script import File_Class_Extended
 
 file_extended = File_Class_Extended("1-1-3neg_music.csv",
-                      "/home/abrar/Desktop/transformed_seed_extracted/music/Subject 1/Neg/")
+                      "")
 
 file_basic = File_Class("1-1-3neg_music.csv",
-                      "/home/abrar/Desktop/transformed_seed_extracted/music/Subject 1/Neg/")
+                      "")
 
 
 print(file_extended.data_shape)

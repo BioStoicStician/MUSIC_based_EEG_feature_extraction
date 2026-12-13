@@ -70,8 +70,8 @@ def read_dir_matrix(dir_location_local, label_value_local):
 #testing codes, starts--->
 
 
-'''neg_data_matrix, neg_label_vector = read_dir_matrix("/home/abrar/Desktop/music_dir/Neg", 1)
-neu_data_matrix, neu_label_vector = read_dir_matrix("/home/abrar/Desktop/music_dir/Neu", 2)
+'''neg_data_matrix, neg_label_vector = read_dir_matrix("", 1)
+neu_data_matrix, neu_label_vector = read_dir_matrix("", 2)
 
 feature_matrix = np.concatenate((neg_data_matrix,neu_data_matrix))
 label_vector = np.concatenate((neg_label_vector,neu_label_vector))
@@ -80,13 +80,13 @@ print(feature_matrix.shape)
 print(label_vector.shape)
 
 
-data_matrix_1 = read_file_matrix("/home/abrar/Desktop/music_dir/Neg/7-3-15neg_music.csv")
+data_matrix_1 = read_file_matrix("")
 data_matrix_2 = feature_matrix[223]
 
 print(np.array_equal(data_matrix_1,data_matrix_2))
 print(label_vector[223])
 
-data_matrix_3 = read_file_matrix("/home/abrar/Desktop/music_dir/Neu/11-1-8neu_music.csv")
+data_matrix_3 = read_file_matrix("")
 data_matrix_4 = feature_matrix[449]
 
 print(np.array_equal(data_matrix_3,data_matrix_4))
@@ -100,7 +100,7 @@ print(label_vector[449])'''
 
 
 
-'''neg_data_matrix, neg_label_vector = read_dir_matrix("/home/abrar/Desktop/music_dir/Neg", 1)
+'''neg_data_matrix, neg_label_vector = read_dir_matrix("", 1)
 
 print(neg_data_matrix.shape)
 print(type(neg_data_matrix))
@@ -108,7 +108,7 @@ print(type(neg_data_matrix))
 print(neg_label_vector.shape)
 print(type(neg_label_vector))
 
-data_matrix_1 = read_file_matrix("/home/abrar/Desktop/music_dir/Neg/2-2-7neg_music.csv")
+data_matrix_1 = read_file_matrix("")
 data_matrix_2 = neg_data_matrix[3]
 
 print(np.array_equal(data_matrix_1,data_matrix_2))
@@ -120,8 +120,8 @@ print(np.array_equal(data_matrix_1,data_matrix_2))
 
 '''
 
-file_loc = "/home/abrar/Desktop/music_dir/Neg/6-1-12neg_music.csv"
-dir_loc = "/home/abrar/Desktop/music_dir/Neg"
+file_loc = ""
+dir_loc = ""
 
 data_matrix_1 = read_file_matrix(file_loc)
 
